@@ -1,0 +1,35 @@
+{
+  "guncellemeTarihi": "2026-10-01",
+  "not": "Örnek başlangıç değerleridir, resmî tahmin değildir. Kullanmadan önce TÜİK TÜFE verileri, TCMB Piyasa Katılımcıları Anketi ve güncel vergi mevzuatı ile doğrulayıp Varsayılanlar ekranından güncelleyin.",
+  "enflasyonPatikasi": [0.28, 0.2, 0.15, 0.12, 0.1],
+  "marrEsasi": "reel",
+  "marr": 0.08,
+  "kredi": {
+    "aylikFaiz": 0.035,
+    "ticariKkdf": 0,
+    "ticariBsmv": 0.05,
+    "bireyselKkdf": 0.15,
+    "bireyselBsmv": 0.15,
+    "dosyaMasrafiOrani": 0.005
+  },
+  "vergi": {
+    "kurumlarVergisi": 0.25,
+    "zararDevirYili": 5,
+    "amortismanEndeksle": false
+  },
+  "doviz": {
+    "usdTry": 42,
+    "eurTry": 49,
+    "abdEnflasyon": 0.025,
+    "euroEnflasyon": 0.02
+  },
+  "portfoy": {
+    "mevduatBrutFaiz": 0.4,
+    "mevduatStopaj": 0.175,
+    "tahvilGetirisi": 0.32,
+    "tahvilKuponStopaj": 0,
+    "temettuStopaj": 0.15,
+    "altinMakas": 0.01,
+    "dovizMakas": 0.01
+  }
+}

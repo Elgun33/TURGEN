@@ -1,0 +1,9 @@
+node_modules/
+*.log
+# Kişisel veri dosyaları depoya gönderilmez
+data/*.json
+
+# Masaüstü (Tauri) derleme çıktıları
+src-tauri/target/
+src-tauri/gen/
+
